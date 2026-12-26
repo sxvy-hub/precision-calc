@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "Win32 (MinGW-w64 g++)",
+            "includePath": [
+                "${workspaceFolder}/src",
+                "${workspaceFolder}/**",
+                "E:/boost_1_93_0"
+            ],
+            "defines": [
+                "UNICODE",
+                "_UNICODE",
+                "NOMINMAX"
+            ],
+            "compilerPath": "D:/mingw64/bin/g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}

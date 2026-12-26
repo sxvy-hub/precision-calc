@@ -1,0 +1,13 @@
+build/
+build-debug/
+dist/
+*.o
+*.obj
+*.exe
+*.dll
+*.dbg
+*.ilk
+*.pdb
+*.tsv
+Thumbs.db
+.DS_Store
