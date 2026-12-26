@@ -2,6 +2,9 @@
 
 一个用 **C++17 + Win32 + GDI+** 编写的 Windows 桌面计算器：深色 / 亮色双主题、首次启动开始界面、可持久化设置、可切换数字分组，界面为无命令行窗口的单文件 exe，双击即可运行。计算内核使用 **Boost.Multiprecision**（`cpp_int` 任意精度整数 + 150 位 `cpp_dec_float` 高精度小数），对普通计算器会显示“无穷/错误”的大数尽量给出精确结果或 100 位有效数字的科学计数结果。
 
+> 在线主页与下载页（VibeHub）：<https://gamesvibe.app/play/vp5ufiBg_pnvhqzdv47KV>
+> 公开源码仓库（允许共创，MIT）：<https://github.com/sxvy-hub/precision-calc>
+
 ![开始界面](docs/screenshots/welcome.png)
 
 ![主界面（暗色）](docs/screenshots/main-dark.png)
